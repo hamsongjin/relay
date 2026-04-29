@@ -1,0 +1,17 @@
+.shell {
+  min-height: 100vh;
+  background: #f6f7f9;
+  color: #172033;
+}
+
+.main {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  padding: 32px 24px 48px;
+}
+
+@media (max-width: 720px) {
+  .main {
+    padding: 20px 16px 36px;
+  }
+}

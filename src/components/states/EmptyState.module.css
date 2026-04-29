@@ -1,0 +1,24 @@
+.empty {
+  display: grid;
+  gap: 8px;
+  border: 1px solid #dfe3ea;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 32px 20px;
+  text-align: center;
+}
+
+.empty h2 {
+  margin: 0;
+  color: #172033;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.empty p {
+  margin: 0;
+  color: #8a94a6;
+  font-size: 14px;
+  line-height: 1.6;
+}

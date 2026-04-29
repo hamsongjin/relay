@@ -1,0 +1,21 @@
+.placeholder {
+  display: grid;
+  gap: 14px;
+  border: 1px solid #dfe3ea;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 20px;
+}
+
+.placeholder p {
+  margin: 0;
+  color: #4b5568;
+  line-height: 1.6;
+}
+
+.placeholder a {
+  width: fit-content;
+  color: #1f5eff;
+  font-weight: 700;
+  text-decoration: none;
+}
